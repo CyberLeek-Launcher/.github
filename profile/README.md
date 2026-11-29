@@ -16,7 +16,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/99315052fbd4b6795768dbf9.png" />
       <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/848d0167a26ed7972f26c32a.png" />
-      <img alt="Download the package" src="https://designreadme.top/assets/848d0167a26ed7972f26c32a.png" width="640" height="200" />
+      <img alt="Download the package" src="https://designreadme.top/assets/848d0167a26ed7972f26c32a.png" width="320" height="100" />
     </picture>
   </a>
 </p>
