@@ -1,11 +1,9 @@
 <!-- Hero Banner -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/2c485a678138c6a5b785d5e3.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/1fdc5b64d445bdf4386f9c09.png" />
-    <img alt="GTA 6 CyberLeek Launcher hero banner" src="https://designreadme.top/assets/1fdc5b64d445bdf4386f9c09.png" width="100%" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/409794a0b21e41ddd25877be.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/4acc219186cce2deeeed74f9.svg">
+  <img alt="Axis Suite" src="https://designreadme.top/assets/4acc219186cce2deeeed74f9.svg" width="1200" height="300">
+</picture>
 
 <div align="center">
 
